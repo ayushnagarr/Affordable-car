@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Trades</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/file.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="name">
+            <h1>Car Becho</h1>
+        </div>
+        <div class="searchcont">
+            <form class="carsearch">
+                <input class="sb" type="text" placeholder="Search your Dream Car"/>
+                <button type="submit" class="searchbutton">Search</button>
+            </form>
+        </div>
+        <div class="credentials">
+            <button class="login">Log In</button>
+            <button class="signup">Sign Up</button>
+        </div>
+    </div>
+    <div class = "subheader">
+        <div class="navv">
+        <nav>
+            <ul>
+                <li>Buy Used Car
+                <ul>
+                    <li>Browse by budget</li>
+                    <li>Browse by fuel</li>
+                    <li>Browse by brand</li>
+                    <li>Browse by body type</li>
+                    <li>Browse by transmission</li>
+                </ul>
+                </li>
+                <li>Sell Used Car
+                    <ul>
+                        <li>Know Valuation</li>
+                        <li>Car Selling Tips</li>
+                    </ul>
+                </li>
+                <li>Car Finance
+                    <ul>
+                        <li>Used car loan</li>
+                        <li>Used car loan eligibility</li>
+                        <li>Used car loan interest rates</li>
+                        <li>Used car EMI calculator</li>
+                    </ul>
+                </li>
+                <li>Reviews
+                    <ul>
+                        <li>User Reviews</li>
+                        <li>Expert Reviews</li>
+                        <li>Post your review</li>
+                    </ul>
+                </li>
+                <li>Car Services
+                    <ul>
+                        <li>PDI</li>
+                        <li>Car Service History</li>
+                        <li>Car Servicing & Repair</li>
+                        <li>Car Scrap</li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+        </div>
+        <div class="loc">
+        <button class="location">
+            Location
+        </button>
+        </div>
+    </div>
+    <div class="imagemain">
+        <img src="../images/home.jpg" alt="Welcome" />
+    </div>
+    <div class="hotselling">
+        <div class="hsctitle">
+            <p>
+                Hot Selling Cars
+            </p>
+        </div>
+        <div class="hscmenus">
+            <ul>
+                <li>SUV</li>
+                <li>Hatchback</li>
+                <li>Sedan</li>
+                <li>MPV</li>
+                <li>Crossover</li>
+            </ul>
+        </div>
+        <div class="hsccontent">
+            <div class="slider">
+                <div class="slides">
+                    <div class="slide">
+                        <img src="../images/ertiga.jpg" alt="Car 1">
+                        <p class="name">Maruti Suzuki Ertiga</p>
+                        <p class="type">MUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/swift.jpg" alt="Car 1">
+                        <p class="name">Maruti Suzuki Swift</p>
+                        <p class="type">Hatchback</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/creta.jpg" alt="Car 1">
+                        <p class="name">Hyundai Creta</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/brezza.jpg" alt="Car 1">
+                        <p class="name">Maruti Suzuki Brezza</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/fronx.jpg" alt="Car 1">
+                        <p class="name">Maruti Nexa Fronx</p>
+                        <p class="type">Crossover</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/baleno.jpg" alt="Car 1">
+                        <p class="name">Maruti Nexa Baleno</p>
+                        <p class="type">Hatchback</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/punch.jpg" alt="Car 1">
+                        <p class="name">Tata Punch</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/scorpion.jpg" alt="Car 1">
+                        <p class="name">Mahindra Scorpio-N</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/nexon.jpg" alt="Car 1">
+                        <p class="name">Tata Nexon</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                    <div class="slide">
+                        <img src="../images/gvitara.jpg" alt="Car 1">
+                        <p class="name">Maruti Nexa Grand Vitara</p>
+                        <p class="type">SUV</p>
+                        <p class="price">Starting at 59999</p>
+                        <button>View</button>
+                    </div>
+                </div>
+                <button class="prev" onclick="prevSlide()">&#10094;</button>
+                <button class="next" onclick="nextSlide()">&#10095;</button>
+            </div>
+        </div>
+        <div class="hscshowall">
+            <button>
+                View All
+            </button>
+        </div>
+    </div>
+</body>
+</html>
